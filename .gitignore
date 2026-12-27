@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Sauvegardes : hashs de mots de passe, clé glpicrypt.key
+sauvegardes/
+*.sql
+*.sql.gz
+*.tgz
+*.tar.gz
+
+# Fichiers bureautiques et temporaires
+*.docx
+.~lock.*
+*~
+.DS_Store
+.vscode/
+.idea/
